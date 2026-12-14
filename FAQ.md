@@ -9,11 +9,11 @@
 In your Streamer.bot folder:
 
 ```
-Chat Games/Slot Machine Game/SMG-Settings.json        ← all settings, messages & emotes
-Chat Games/Slot Machine Game/SMG-Settings.json.bak    ← automatic backup, written before every save
-Chat Games/Slot Machine Game/uiframework.layout.json  ← your layout of the window: theme, renamed or hidden pages and fields
-Chat Games/Logs/SMG-log-yyyy-MM-dd.txt                ← action log, one file per day
-UIFramework/lib/<version>/UIFramework.dll             ← the settings window, downloaded on first open
+Chat Games/Slot Machine Game/SMG-Settings.json                   ← all settings, messages & emotes
+Chat Games/Slot Machine Game/SMG-Settings.json.bak               ← automatic backup, written before every save
+Chat Games/Slot Machine Game/UIFramework/uiframework.layout.json ← your layout of the window: theme, renamed or hidden pages and fields
+Chat Games/Logs/SMG-log-yyyy-MM-dd.txt                           ← action log, one file per day
+UIFramework/lib/<version>/UIFramework.dll                        ← the settings window, downloaded on first open
 ```
 
 There's no need to edit any of them by hand; the settings window covers all of it.
@@ -29,7 +29,7 @@ against the SHA-256 published next to it and puts it in `UIFramework\lib\<versio
 folder. `No` opens that folder so you can place the file yourself. Later releases are offered in a dialog of their
 own: `Yes` takes one, `No` skips it, `Cancel` asks again at the next open, and the dialog says whether
 Streamer.bot has to be restarted for it. A `UIFramework\loader.json` under your Streamer.bot folder holding
-`{ "autoUpdate": false }` stops the check for every game on settings action 0.3.0 or newer (this one has 0.3.2);
+`{ "autoUpdate": false }` stops the check for every game on settings action 0.3.0 or newer (this one has 1.0.0);
 a game on an older one only reads its own `uiframework.layout.json`. If the log says `UIFramework.dll was not found`, open
 the window again and answer `Yes`, or put the DLL from the
 [releases](https://github.com/aaskjer/UIFramework-Streamer.bot/releases) into that folder by hand.
@@ -44,8 +44,8 @@ the window again and answer `Yes`, or put the DLL from the
 Yes. The pencil at the bottom left switches to the customise mode: drag a field onto another to reorder it, onto a
 page in the rail to move it there, right-click for *Rename*, *Hide* and *Move to page*; pages can be renamed,
 reordered, given another icon or hidden the same way. The bar on top picks the accent colour, and *Reset layout*
-puts everything back. It all lives in `uiframework.layout.json` next to `SMG-Settings.json`, so an update of the
-game never undoes it. A hidden field keeps its value.
+puts everything back. It all lives in `UIFramework\uiframework.layout.json` next to `SMG-Settings.json`, so an
+update of the game never undoes it. A hidden field keeps its value.
 
 **Q: How do I reset all settings to defaults?**
 
