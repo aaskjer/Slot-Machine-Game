@@ -28,7 +28,7 @@ window. `No` opens that folder instead, for when you would rather drop the file 
 offers it: `No` skips that version, `Cancel` asks again at the next open. The dialog also says whether
 Streamer.bot has to be restarted for the new window.
 
-Hover over an option for a tooltip with the details. `Save` or `Ctrl+S` keeps your changes, `Save & Exit` also closes the window, and `Ctrl+1` to `Ctrl+7` jump between the pages. The buttons at the bottom left switch between dark and light, reset everything or only the page in front, and open the customise mode: rename, reorder, hide or move pages and fields by drag and drop or from their context menu, pick an accent colour, and the window keeps that layout in `uiframework.layout.json` next to the settings — through every update of the game. When a new version of the game is out, a pill shows up in the header.
+Hover over an option for a tooltip with the details. `Save` or `Ctrl+S` keeps your changes, `Save & Exit` also closes the window, and `Ctrl+1` to `Ctrl+7` jump between the pages. The buttons at the bottom left switch between dark and light, reset everything or only the page in front, and open the customise mode: rename, reorder, hide or move pages and fields by drag and drop or from their context menu, pick an accent colour, and the window keeps that layout in `UIFramework\uiframework.layout.json` next to the settings — through every update of the game. When a new version of the game is out, a pill shows up in the header.
 
 ## Game
 <p align="center"><img alt="Game page" src="Assets/setup-guide/game.png"></p>
